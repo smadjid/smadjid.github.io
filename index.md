@@ -27,7 +27,7 @@ description: Research by Madjid Sadallah on human-computer interaction, learning
 
   <section class="home-section" aria-labelledby="interests-heading">
     <div class="home-section__heading">
-      <h2 id="interests-heading">Research interests</h2>
+      <h2 id="interests-heading">Areas of work</h2>
       <a href="/projects/">Projects <span aria-hidden="true">→</span></a>
     </div>
     <p>My projects range from analysing learner activity and designing learning analytics tools to recommending learning paths and studying multimodal access to scientific content.</p>
