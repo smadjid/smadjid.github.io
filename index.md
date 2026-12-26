@@ -9,7 +9,7 @@ description: Research by Madjid Sadallah on human-computer interaction, learning
     <div class="home-hero__content">
       <p class="eyebrow">Computer science · Human–computer interaction</p>
       <h1>Madjid Sadallah<span class="home-hero__degree">, Ph.D.</span></h1>
-      <p class="home-hero__intro">I study how people use digital systems to learn and access complex information.</p>
+      <p class="home-hero__intro">I work on digital tools that support learning and make complex information easier to access.</p>
       <ul class="home-hero__links" aria-label="Academic profiles and contact">
         <li><a href="https://scholar.google.com/citations?user=A8So5p8AAAAJ">Google Scholar</a></li>
         <li><a href="https://orcid.org/0000-0001-9118-0235">ORCID</a></li>
