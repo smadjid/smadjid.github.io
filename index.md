@@ -20,21 +20,14 @@ description: Research by Madjid Sadallah on human-computer interaction, learning
     </div>
   </header>
 
-  <section class="home-section home-section--vision" aria-labelledby="vision-heading">
-    <h2 id="vision-heading">Research vision</h2>
-    <p class="research-vision__lead"><strong>Human-centered cognitive systems</strong> for learning, accessibility and knowledge exploration.</p>
+  <section class="home-section" aria-labelledby="research-heading">
+    <h2 id="research-heading">Research</h2>
     <p>I study how people and intelligent systems can work together to explore, construct and communicate knowledge. My work brings together artificial intelligence, learning sciences, human–computer interaction and accessibility, with attention to human understanding, agency and participation.</p>
-    <h3>Questions guiding my work</h3>
-    <ol class="research-questions">
-      <li>How can intelligent systems support meaningful learning and the exploration of knowledge?</li>
-      <li>How can accessible, multimodal interaction support collaboration and access to complex content?</li>
-      <li>How can AI augment cognitive activity while preserving human agency and understanding?</li>
-    </ol>
   </section>
 
-  <section class="home-section" aria-labelledby="research-heading">
+  <section class="home-section" aria-labelledby="interests-heading">
     <div class="home-section__heading">
-      <h2 id="research-heading">Research interests</h2>
+      <h2 id="interests-heading">Research interests</h2>
       <a href="/projects/">Projects <span aria-hidden="true">→</span></a>
     </div>
     <p>My projects range from analysing learner activity and designing learning analytics tools to recommending learning paths and studying multimodal access to scientific content.</p>

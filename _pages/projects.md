@@ -4,7 +4,7 @@ title: Projects
 permalink: /projects/
 ---
 
-<div class="page page--wide">
+<div class="page">
   <h1>Selected Projects</h1>
 
   <h2 class="projects-section-title">Research Programmes</h2>
