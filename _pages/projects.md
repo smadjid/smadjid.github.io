@@ -4,7 +4,7 @@ title: Projects
 permalink: /projects/
 ---
 
-<div class="page">
+<div class="page page--wide">
   <h1>Selected Projects</h1>
 
   <h2 class="projects-section-title">Research Programmes</h2>
@@ -87,11 +87,10 @@ permalink: /projects/
   <div class="projects-grid">
 
     <div class="project-card">
-      <img src="/assets/images/rhetconnect.png" alt="RhetConnect" class="project-card__image">
       <div>
         <div class="project-card__title"><a href="https://github.com/smadjid/RhetConnect">RhetConnect</a></div>
         <p class="project-card__excerpt">Independent research extending earlier work on rhetorical structure for multimedia documents (from COREADA). Formalizes rhetorical connectivity for multimedia adaptation, a coherence-preserving selection algorithm, and the RhetConnect Corpus v1.0.</p>
-        <a href="/projects/rhetconnect" class="project-card__link">Details →</a>
+        <a href="/projects/rhetconnect/" class="project-card__link">Details →</a>
       </div>
     </div>
 

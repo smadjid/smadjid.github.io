@@ -1,14 +1,14 @@
 # Site settings
 title: Madjid Sadallah
-tagline: Ph.D., Researcher — AI & Education
-description: Research website of Madjid Sadallah — AI in Education, HCI, Learning Analytics, Accessibility
+tagline: Researcher in human-computer interaction, learning technologies and accessibility
+description: Academic profile of Madjid Sadallah, researcher at LIRIS (CNRS UMR 5205) in Lyon.
 url: "https://www.madjidsadallah.net"
 
 # Author
 author:
   name: "Madjid Sadallah"
   avatar: "/assets/images/smdj.jpg"
-  bio: "Ph.D., Researcher — AI & Education"
+  bio: "Postdoctoral researcher at LIRIS (CNRS UMR 5205)"
   location: "Lyon, France"
   twitter: "smadjid"
   linkedin: "smadjid"

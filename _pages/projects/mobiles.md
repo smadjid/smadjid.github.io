@@ -11,11 +11,11 @@ permalink: /projects/mobiles/
 
   <h2>Description</h2>
 
-  <p>The ANR MOBILES project aims to document, understand, and support the spatial practices and language learning experiences of international students welcomed in higher education institutions in France. The uniqueness of the project lies in analyzing the potential learning opportunities offered by immersive stays through spatial practices enhanced by digital tools.</p>
+  <p>The ANR MOBILES project studied the spatial practices and language-learning experiences of international students in French higher education. It examined how students' use of urban spaces can create opportunities for situated learning.</p>
 
   <p>The project involves (1) analyzing the spatial practices of students, uncovering learning opportunities within their contexts; (2) designing a city mapping interface that combines heterogeneous data sources and allows for both quantitative and qualitative exploration; (3) studying how user-participation-based recommendation systems can be implemented to support learning objectives.</p>
 
-  <p>A significant part of the MOBILES project entails (1) developing innovative methods for collecting explicit and declared activity traces from diverse and geolocated sources, such as photographs, social networks, route searches, and more; (2) devising modeling, analysis, and visualization methods that blend qualitative approaches with formalized techniques in computer science and geomatics.</p>
+  <p>The project developed methods for collecting participant-contributed activity traces from geolocated sources, including photographs, social networks and route searches. It also studied ways to model, analyse and visualise these data using qualitative methods, computer science and geomatics.</p>
 
   <h2>My Role</h2>
 
@@ -29,5 +29,5 @@ permalink: /projects/mobiles/
     <li>Utilize the enriched geolocation traces to offer recommendations for diversifying students' practices and learning experiences.</li>
   </ul>
 
-  <p>The ultimate goal is to understand the annotations provided by students and explore how they can be correlated with the trajectories of new students, identifying similarities in their traces to recommend relevant locations to their peers and explain why these places were useful.</p>
+  <p>The work examined whether student annotations and geolocation traces could be used to identify relevant places for other students, and how recommendations might explain the reasons for suggesting them.</p>
 </div>

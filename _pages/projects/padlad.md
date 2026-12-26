@@ -11,7 +11,7 @@ permalink: /projects/padlad/
 
   <h2>Description</h2>
 
-  <p>PaDLAD is a collaborative toolkit designed to empower educational practitioners in the co-creation of learning data dashboards. The goal is to enable effective tracking and identification of indicators, while providing a solution to detect and troubleshoot problematic areas.</p>
+  <p>PaDLAD is a collaborative toolkit for co-designing learning analytics dashboards with educational practitioners. It supports the selection of indicators and the identification of issues that dashboards should help users investigate.</p>
 
-  <p>The toolkit offers a streamlined approach to better aggregate and contextualize relevant information, helping users make informed decisions and drive better outcomes. PaDLAD is a powerful tool that enables educators to more easily imagine and prototype customized dashboards for their specific needs, improving the effectiveness of their educational practices.</p>
+  <p>The toolkit supports the aggregation and contextualisation of information, and lets participants specify and prototype dashboards for particular uses.</p>
 </div>

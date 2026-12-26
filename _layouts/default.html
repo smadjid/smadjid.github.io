@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="{{ page.description | default: site.description }}">
-  <title>{% if page.title %}{{ page.title | strip_html }} — {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <title>{% if page.url == '/' %}{{ site.title }}{% elsif page.title %}{{ page.title | strip_html }} — {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
   <link rel="stylesheet" href="/assets/css/style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,8 +23,9 @@
   {% endif %}
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   {% include nav.html %}
-  <main class="main">
+  <main class="main" id="main-content">
     {{ content }}
   </main>
   {% include footer.html %}
